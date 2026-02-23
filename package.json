@@ -1,0 +1,22 @@
+{
+  "name": "elastic-brain",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Elasticsearch-backed knowledge store and session transcript indexer for AI coding agents",
+  "license": "MIT",
+  "author": "Nathan Smith",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/smith/elastic-brain.git"
+  },
+  "scripts": {
+    "setup": "node setup.mjs",
+    "index-transcripts": "node index-transcripts.mjs",
+    "search": "node search.mjs",
+    "reindex": "npm run setup && npm run index-transcripts"
+  },
+  "dependencies": {
+    "@elastic/elasticsearch": "^9"
+  }
+}
